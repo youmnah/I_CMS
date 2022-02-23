@@ -1,0 +1,56 @@
+<button class="btn" (click)="Logout()" style="padding: 10px; float:right;">Logout</button>
+
+<div *ngIf="this.Project" class="ProjectBlock">
+    <h4 class="ProjectHeader">Project Details</h4>
+    <div class="ProjectBody">
+        <div class="form-group">
+            <label for="projectName">Project Name</label>
+            <input type="text" [(ngModel)]="this.Project.project.projectName" />
+        </div>
+        <div class="form-group">
+            <label for="budget">Budget</label>
+            <input type="number" [(ngModel)]="this.Project.project.budget" />
+        </div>
+        <div class="form-group">
+            <label for="statusID">Status</label>
+            <select [(ngModel)]="this.Project.project.statusID">
+                <option *ngFor="let x of this.StatusList" [value]="x.statusID">{{x.status}}</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="startDate">Start Date</label>
+            <input type="Date" [(ngModel)]="this.Project.project.startDate" />
+        </div>
+        <div class="form-group">
+            <label for="endDate">End Date</label>
+            <input type="Date" [(ngModel)]="this.Project.project.endDate" />
+        </div>
+    </div>
+    <br /><br />
+    <table class="Projectstable">
+        <thead>
+            <tr>
+                <th>Expenses</th>  
+                <th>DateTime</th>  
+                <th>Type</th>      
+                <th>Cost</th>
+                <th><a class="adda" (click)="add();"><img src="/assets/add.png" class="addbutton" /></a></th>               
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let expense of this.Project.expensesList; index as i">
+                <td><input type="text" [(ngModel)]="expense.expenses" /></td>
+                <td><input type="Date" [attr.disabled]="expense.expensesID ? true : null" [(ngModel)]="expense.expensesDateTime" /></td>
+                <td>
+                    <select [(ngModel)]="expense.expensesTypeID">
+                        <option *ngFor="let x of this.ExpensesTypeList" [value]="x.expensesTypeID">{{x.expensesType}}</option>
+                    </select>
+                </td>
+                <td><input type="number" [(ngModel)]="expense.cost" /></td>
+                <td><a (click)="delete(i);"><img src="/assets/delete.png" class="deletebutton" /></a></td>
+            </tr>
+        </tbody>
+    </table>
+    <br /><br />
+    <button class="btn btn-primary" (click)="onSubmit()">Save</button>
+</div>

@@ -1,0 +1,32 @@
+<button class="btn" (click)="Logout()" style="padding: 10px; float:right;">Logout</button>
+
+<div class="Projects">   
+    <h2>Projects List</h2> 
+    <a class="adda" (click)="add();"><img src="/assets/add.png" class="addbutton" /></a>   
+    <table class="Projectstable">
+      <thead>
+          <tr>
+            <th>ProjectId</th>
+            <th>ProjectName</th>
+            <th>Budget</th>
+            <th>StartDate</th>
+            <th>EndDate</th>
+            <th>Status</th>
+            <th></th>
+            <th></th>
+          </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let Project of this.Projects; index as i">
+          <td>{{ Project.projectID }}</td>
+          <td>{{ Project.projectName }}</td>
+          <td>{{ Project.budget }}</td>
+          <td>{{ Project.startDate }}</td>
+          <td>{{ Project.endDate }}</td>
+          <td>{{ Project.status }}</td>
+          <td><a (click)="edit(Project.projectID);"><img src="/assets/editing.png" class="editbutton" /></a></td>
+          <td><a (click)="delete(Project.projectID, i);"><img src="/assets/delete.png" class="deletebutton" /></a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
