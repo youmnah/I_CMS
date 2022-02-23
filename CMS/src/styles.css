@@ -1,0 +1,113 @@
+body {
+    display: block;
+    margin:0 !important;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+  .toolbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: #fafafa;
+    color: black;
+    font-weight: 600;
+    text-align: center;
+    width:100%;
+    font-size:30px;
+  }
+
+  .toolbar img {
+    margin: 0 16px;
+  }
+  .toolbar span {
+    font-size:20px;
+    text-align:center;
+    width:100%;
+  }
+
+  footer {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    line-height: 20px;
+  }
+
+  footer a {
+    display: flex;
+    align-items: center;
+  }
+
+  .btn {
+    background: #aa9763;
+    background-image: -webkit-linear-gradient(top, #aa9763, #5e5e5f);
+    background-image: -moz-linear-gradient(top, #aa9763, #5e5e5f);
+    background-image: -ms-linear-gradient(top, #aa9763, #5e5e5f);
+    background-image: -o-linear-gradient(top, #aa9763, #5e5e5f);
+    background-image: linear-gradient(to bottom, #aa9763, #5e5e5f);
+    -webkit-border-radius: 20;
+    -moz-border-radius: 20;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+    border:none;
+  }
+
+  .form-group label{
+    float:left;
+    display:inline-block;
+  }
+
+  .form-group input, .form-group select{
+      float:right;
+      display:inline-block;
+      width:170px;
+  }
+
+  table.Projectstable {
+    border: 1px solid #000000;
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+  }
+  table.Projectstable td, table.Projectstable th {
+    border: 1px solid #AAAAAA;
+  }
+  table.Projectstable tbody td {
+    font-size: 13px;
+  }
+  table.Projectstable thead {
+    background: #000000;
+    background: -moz-linear-gradient(top, #404040 0%, #191919 66%, #000000 100%);
+    background: -webkit-linear-gradient(top, #404040 0%, #191919 66%, #000000 100%);
+    background: linear-gradient(to bottom, #404040 0%, #191919 66%, #000000 100%);
+  }
+  table.Projectstable thead th {
+    font-size: 15px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-align: center;
+  }
+  table.Projectstable tfoot {
+    font-size: 14px;
+    font-weight: normal;
+    background: #D0E4F5;
+    background: -moz-linear-gradient(top, #dcebf7 0%, #d4e6f6 66%, #D0E4F5 100%);
+    background: -webkit-linear-gradient(top, #dcebf7 0%, #d4e6f6 66%, #D0E4F5 100%);
+    background: linear-gradient(to bottom, #dcebf7 0%, #d4e6f6 66%, #D0E4F5 100%);
+  }
+  table.Projectstable tfoot td {
+    font-size: 14px;
+  }
+
+  .editbutton, .deletebutton, .addbutton {
+    width: 20px;
+    height: 20px;
+  }
+
+  .adda{
+    display:inline;
+    float:right;
+    padding-top: 30px;
+  }

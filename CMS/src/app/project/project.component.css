@@ -1,0 +1,35 @@
+.ProjectBlock {
+    float:none;
+    width:80%;
+    border: 1px black solid;
+    text-align:center;
+    margin:20px auto;
+    padding:20px;
+}
+
+.ProjectBody
+{ 
+    min-width:400px;
+    max-width:400px;
+}
+
+.ProjectBody .form-group {
+    padding:20px;
+}
+
+.ProjectBlock table.Projectstable {
+    width: 70%;
+    margin:0 auto;
+}
+
+.ProjectBlock table.Projectstable thead th {
+    background-color:#FFFFFF;
+    font-size: 10px;
+    font-weight: normal;
+    color: #000000;
+    text-align: center;
+}
+
+.ProjectBlock .adda {
+    padding-top: 0;
+}

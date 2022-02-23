@@ -1,0 +1,21 @@
+<div class="LoginBlock">
+    <h4 class="LoginHeader">Login</h4>
+    <div class="LoginBody">
+        <form [formGroup]="formGroup" (ngSubmit)="onSubmit()">
+            <div class="form-group">
+                <label for="Username">Username</label>
+                <input type="text" formControlName="Username" class="form-control" />
+            </div>
+            <br />
+            <br />
+            <div class="form-group">
+                <label for="Password">Password</label>
+                <input type="password" formControlName="Password" class="form-control" />
+            </div>
+            <br />
+            <br />
+            <br />
+            <button class="btn btn-primary">Login</button>
+        </form>
+    </div>
+</div>

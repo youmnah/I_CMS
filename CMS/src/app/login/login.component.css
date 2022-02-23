@@ -1,0 +1,11 @@
+.LoginBlock {
+    float:none;
+    width:30%;
+    border: 1px black solid;
+    border-radius:20px;
+    text-align:center;
+    margin:20px auto;
+    padding:20px;
+    min-width:300px;
+    max-width:300px;
+}
