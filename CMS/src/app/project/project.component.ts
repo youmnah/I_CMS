@@ -90,7 +90,6 @@ export class ProjectComponent implements OnInit {
       delete this.Project.expensesList[i].expensesDateTime;
       delete this.Project.expensesList[i].expensesType;
     }
-    console.log(this.Project);
     this.commonService.SaveProject(JSON.stringify(this.Project)).subscribe(data => {this.router.navigate(['/Projects']);});
   }
 

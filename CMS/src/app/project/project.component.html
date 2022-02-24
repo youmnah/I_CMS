@@ -30,8 +30,7 @@
     <table class="Projectstable">
         <thead>
             <tr>
-                <th>Expenses</th>  
-                <th>DateTime</th>  
+                <th>Expenses</th>
                 <th>Type</th>      
                 <th>Cost</th>
                 <th><a class="adda" (click)="add();"><img src="/assets/add.png" class="addbutton" /></a></th>               
@@ -40,7 +39,6 @@
         <tbody>
             <tr *ngFor="let expense of this.Project.expensesList; index as i">
                 <td><input type="text" [(ngModel)]="expense.expenses" /></td>
-                <td><input type="Date" [attr.disabled]="expense.expensesID ? true : null" [(ngModel)]="expense.expensesDateTime" /></td>
                 <td>
                     <select [(ngModel)]="expense.expensesTypeID">
                         <option *ngFor="let x of this.ExpensesTypeList" [value]="x.expensesTypeID">{{x.expensesType}}</option>
